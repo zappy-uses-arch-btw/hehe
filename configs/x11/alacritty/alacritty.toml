@@ -1,0 +1,23 @@
+general.import = [
+  "~/.config/alacritty/catppuccin-macchiato.toml"
+]
+
+[window]
+
+opacity = 0.95
+
+padding.x = 10
+padding.y = 0
+
+decorations = "Buttonless"
+
+[font]
+
+normal.family = "CaskaydiaCove Nerd Font"
+bold.family = "CaskaydiaCove Nerd Font"
+italic.family = "CaskaydiaCove Nerd Font"
+bold_italic.family = "CaskaydiaCove Nerd Font"
+
+size = 13.0
+[env]
+TERM = "xterm-256color"
