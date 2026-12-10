@@ -34,3 +34,4 @@ Mango is Default config with some changes to human keybinds from those inhuman b
 Walls contains some of my walls
 and firefox is my userChrome.css,user.json,userContent.css for firefox.
 x11 and hyprland tested on arch :)
+hyprland contains its own info and deps file check that out too
