@@ -25,6 +25,12 @@ hl.config({
     },
 })
 
+-- Keybinds
+hl.unbind("SUPER + SHIFT + L")
+hl.bind("SUPER + SHIFT + L", hl.dsp.exec_cmd("hyprlock"))
+hl.bind("Print", hl.dsp.exec_cmd("grim ~/Pictures/Screenshots/$(date +'%Y%m%d_%H%M%S').png"))
+hl.bind("SHIFT + Print", hl.dsp.exec_cmd("grim -g \"$(slurp)\" ~/Pictures/Screenshots/$(date +'%Y%m%d_%H%M%S').png"))
+
 -- Layer rules
 hl.layer_rule({
     name = "fuzzel",
@@ -38,4 +44,5 @@ hl.layer_rule({
 hl.on("hyprland.start", function()
     hl.exec_cmd("swaybg -i /home/duke/Pictures/Wallpapers/wallhaven-9oe8v8.jpg")
     hl.exec_cmd("mako")
+    hl.exec_cmd("hypridle")
 end)

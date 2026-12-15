@@ -1,9 +1,16 @@
 Dependencies:
-       Hyprland
+       hyprland
+       hypridle
+       hyprlock
+       hyprsunset
        foot
        fuzzel
-       zsh , zsh-completions , zsh-autosuggestions , zsh-syntax-highlighting
+       zsh
+       zsh-completions
+       zsh-autosuggestions
+       zsh-syntax-highlighting
        bat
        exa
        starship
-       CaskaydiaCove Nerd Font
+       ttf-cascadia-code-nerd
+       ttf-cascadia-mono-nerd
