@@ -34,7 +34,7 @@ Hyprland(fuzzel,foot,hyprland,zsh,starship) : Catppuccin-Macchiato
 x11(rofi,alacritty)                         : Catppuccin-Macchiato
 
 GTK and Kvantum Themes:
-Catppuccin-Macchiato: https://github.com/Fausto-Korpsvart/Catppuccin-GTK-Theme (tweaks : 2 border radius,border,dark,lavender)
+/n Catppuccin-Macchiato: https://github.com/Fausto-Korpsvart/Catppuccin-GTK-Theme (tweaks : 2 border radius,border,dark,lavender)
 
 Catppuccin-Macchiato-Lavender (Kvantum): https://github.com/catppuccin/kvantum/blob/main/themes/catppuccin-macchiato-lavender/
 
