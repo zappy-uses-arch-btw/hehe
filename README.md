@@ -1,34 +1,38 @@
 This are my dotfiles! for my setup \
 not in any ones liking so go back if you came finding some good looking ones
 
-Deps=> \
-Sway     : SwayFX,swaybg,fuzzel,foot,i3status-rust,Terminus Font,JetBrainsMono Font \
-Mango    : Mangowm,foot,fuzzel,JetBrainsMono Nerd Font \
-Hyprland : hyprland/deps.md \
-x11      : alacritty,picom,rofi
-
+Deps=>
+```text
+All folders contains README.md with dependencies in it check them :)
+```
 Fonts=> \
-Sway     : Terminus,JetBrains Mono,Font Awesome 7 \
-Mango    : JetBrainsMono Nerd Font \
-Hyprland : CaskaydiaCove Nerd Font \
+```text
+Sway     : Terminus,JetBrains Mono,Font Awesome 7 
+Mango    : JetBrainsMono Nerd Font 
+Hyprland : CaskaydiaCove Nerd Font 
 x11      : CaskaydiaCove Nerd Font
+oxwm     : CaskaydiaCove Nerd Font
+```
+Icon Pack=> Papirus Icon Theme, Tela Circle Icon theme
 
-Icon Pack=> Papirus Icon Theme
-
-Theme=> \
-Sway(fuzzel,foot,i3status-rust,sway)        : Tokyo Night \
-Mango                                       : Default Config \
-Hyprland(fuzzel,foot,hyprland,zsh,starship) : Catppuccin-Macchiato \
+Theme=>
+```text
+Sway(fuzzel,foot,i3status-rust,sway)        : Tokyo Night 
+Mango                                       : Default Config 
+Hyprland(fuzzel,foot,hyprland,zsh,starship) : Catppuccin-Macchiato
 x11(rofi,alacritty)                         : Catppuccin-Macchiato
+oxwm                                        : Custom Crimson theme
+```
 
-GTK and Kvantum Themes: \
-Catppuccin-Macchiato: https://github.com/Fausto-Korpsvart/Catppuccin-GTK-Theme (tweaks : 2 border radius,border,dark,lavender) \
-Catppuccin-Macchiato-Lavender (Kvantum): https://github.com/catppuccin/kvantum/blob/main/themes/catppuccin-macchiato-lavender/ 
+Chaotic-aur:
+```sh
+sudo pacman-key --recv-key EF925EA60F33D0CB85C44AD13056513887B78AEB --keyserver keyserver.ubuntu.com
+sudo pacman-key --lsign-key EF925EA60F33D0CB85C44AD13056513887B78AEB
 
+sudo pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-keyring.pkg.tar.zst'
+sudo pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-mirrorlist.pkg.tar.zst'
 
-@configs/sway/ Tested On fedora and config is divided into parts. \
-@configs/mango/ is Default config with some changes to human keybinds from those inhuman binds focused around ctrl and alt keys. \
-@Walls/ contains some of my walls. \
-@Firefox/ contains userChrome.css,user.json,userContent.css for firefox. \
-@configs/hyprland/ contains my hyprland config read configs/hyprland/info.md and configs/hyprland/deps.md for more info. \
-@configs/x11/ contains my x11 configs
+#Add this at the bottom of /etc/pacman.conf
+[chaotic-aur]
+Include = /etc/pacman.d/chaotic-mirrorlist
+```

@@ -1,6 +1,0 @@
---theme="Pure-Crimson"
---style="numbers,changes,header"
---italic-text=always
---map-syntax "*.rasi:CSS"
---map-syntax "*.conf:INI"
-

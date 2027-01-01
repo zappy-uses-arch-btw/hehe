@@ -1,0 +1,1 @@
+Default config with some keybind changes.
