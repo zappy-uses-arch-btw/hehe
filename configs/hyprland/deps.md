@@ -14,3 +14,5 @@ Dependencies:
        starship
        ttf-cascadia-code-nerd
        ttf-cascadia-mono-nerd
+       
+qt6ct (only if you are using kvantum themes)
