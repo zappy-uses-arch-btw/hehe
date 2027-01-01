@@ -1,0 +1,46 @@
+[window]
+padding = { x = 10, y = 10 }
+decorations = "None"
+dynamic_padding = true
+
+[font]
+normal = { family = "CaskaydiaCove Nerd Font", style = "Regular" }
+bold = { family = "CaskaydiaCove Nerd Font", style = "Bold" }
+italic = { family = "CaskaydiaCove Nerd Font", style = "Italic" }
+size = 10.0
+
+[cursor]
+style = { shape = "Block", blinking = "Off" }
+
+[colors.primary]
+background = "#0f0b0d"
+foreground = "#f2e6e9"
+
+[colors.cursor]
+text = "#0f0b0d"
+cursor = "#ff3b5c"
+
+[colors.selection]
+text = "#f2e6e9"
+background = "#2e161d"
+
+[colors.normal]
+black   = "#1f1216"
+red     = "#dc143c"
+green   = "#6ca15a"
+yellow  = "#f5d0a9"
+blue    = "#7aa2f7"
+magenta = "#ff758f"
+cyan    = "#9ccfd8"
+white   = "#f2e6e9"
+
+[colors.bright]
+black   = "#7a5c64"
+red     = "#ff3b5c"
+green   = "#84bd70"
+yellow  = "#f4c368"
+blue    = "#89b4fa"
+magenta = "#ff94a8"
+cyan    = "#b4dce3"
+white   = "#ffffff"
+

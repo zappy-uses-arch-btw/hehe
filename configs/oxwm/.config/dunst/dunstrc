@@ -1,0 +1,77 @@
+[global]
+    ### Display ###
+    monitor = 0
+    follow = none
+
+    ### Geometry (Matches Rofi & OXWM Bar) ###
+    width = 320
+    height = (0, 120)
+    origin = top-right
+    offset = (10, 32)
+    scale = 0
+    notification_limit = 4
+
+    ### Progress Bar (Volume / Brightness) ###
+    progress_bar = true
+    progress_bar_height = 6
+    progress_bar_frame_width = 1
+    progress_bar_min_width = 150
+    progress_bar_max_width = 300
+    progress_bar_corner_radius = 0
+
+    ### Borders & Padding (Matches OXWM 2px borders) ###
+    padding = 12
+    horizontal_padding = 12
+    text_icon_padding = 0
+    frame_width = 2
+    frame_color = "#ff3b5c"
+    gap_size = 6
+    separator_height = 1
+    separator_color = "#2e161d"
+    corner_radius = 2
+
+    ### Text & Font (Matches Bar & Rofi) ###
+    font = CaskaydiaCove Nerd Font Bold 10
+    line_height = 2
+    markup = full
+    format = "<span foreground='#ff758f'><b>%s</b></span>\n<span foreground='#f2e6e9'>%b</span>"
+    alignment = left
+    vertical_alignment = center
+    show_age_threshold = 60
+    ellipsize = middle
+    ignore_newline = no
+    stack_duplicates = true
+    hide_duplicate_count = false
+    show_indicators = no
+
+    ### Text-Only (No Icons) ###
+    icon_position = off
+
+    ### History & Controls ###
+    sticky_history = yes
+    history_length = 20
+    mouse_left_click = close_current
+    mouse_middle_click = do_action, close_current
+    mouse_right_click = close_all
+
+[urgency_low]
+    background = "#0f0b0d"
+    foreground = "#7a5c64"
+    frame_color = "#2e161d"
+    highlight = "#7a5c64"
+    timeout = 4
+
+[urgency_normal]
+    background = "#0f0b0d"
+    foreground = "#f2e6e9"
+    frame_color = "#ff3b5c"
+    highlight = "#ff3b5c"
+    timeout = 6
+
+[urgency_critical]
+    background = "#1f1216"
+    foreground = "#f2e6e9"
+    frame_color = "#dc143c"
+    highlight = "#f5d0a9"
+    timeout = 0
+

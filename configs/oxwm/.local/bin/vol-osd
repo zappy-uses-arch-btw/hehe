@@ -1,0 +1,21 @@
+#!/bin/sh
+
+case "$1" in
+    up)   wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+ ;;
+    down) wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%- ;;
+    mute) wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle ;;
+esac
+
+# Read current volume and mute state
+status=$(wpctl get-volume @DEFAULT_AUDIO_SINK@)
+vol=$(echo "$status" | awk '{printf "%d", $2 * 100}')
+
+case "$status" in
+    *MUTED*)
+        dunstify -a "volume" -u low -r 9910 -h int:value:0 "Volume" "Muted"
+        ;;
+    *)
+        dunstify -a "volume" -u normal -r 9910 -h int:value:"$vol" "Volume" "${vol}%"
+        ;;
+esac
+

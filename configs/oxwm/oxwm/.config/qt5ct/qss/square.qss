@@ -1,0 +1,4 @@
+QPushButton, QLineEdit, QComboBox, QSpinBox, QMenu, QToolTip, QTabBar::tab {
+    border-radius: 0px;
+}
+

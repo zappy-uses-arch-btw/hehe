@@ -1,0 +1,22 @@
+#!/bin/sh
+
+options="Lock\nExit OXWM\nReboot\nShutdown"
+
+chosen=$(printf "$options" | rofi -dmenu -i -p "power >" \
+    -theme-str 'window { width: 240px; } listview { lines: 4; } entry { enabled: false; }')
+
+case "$chosen" in
+    "Lock")
+        "$HOME/.local/bin/lock"
+        ;;
+    "Exit OXWM")
+        pkill -x oxwm
+        ;;
+    "Reboot")
+        systemctl reboot
+        ;;
+    "Shutdown")
+        systemctl poweroff
+        ;;
+esac
+

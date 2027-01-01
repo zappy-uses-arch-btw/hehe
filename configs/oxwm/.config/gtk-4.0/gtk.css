@@ -1,0 +1,213 @@
+/* Pure Crimson & Charcoal — Full GTK 4 / Libadwaita Theme (Zero Rounding) */
+
+@define-color accent_color #ff3b5c;
+@define-color accent_bg_color #ff3b5c;
+@define-color accent_fg_color #0f0b0d;
+@define-color destructive_color #dc143c;
+@define-color destructive_bg_color #dc143c;
+@define-color destructive_fg_color #f2e6e9;
+
+@define-color window_bg_color #0f0b0d;
+@define-color window_fg_color #f2e6e9;
+@define-color view_bg_color #0f0b0d;
+@define-color view_fg_color #f2e6e9;
+@define-color headerbar_bg_color #1f1216;
+@define-color headerbar_fg_color #f2e6e9;
+@define-color headerbar_border_color #2e161d;
+@define-color card_bg_color #1f1216;
+@define-color card_fg_color #f2e6e9;
+@define-color dialog_bg_color #0f0b0d;
+@define-color dialog_fg_color #f2e6e9;
+@define-color popover_bg_color #1f1216;
+@define-color popover_fg_color #f2e6e9;
+@define-color sidebar_bg_color #160e12;
+@define-color sidebar_fg_color #f2e6e9;
+@define-color borders #2e161d;
+
+/* Force 0px Radius on Every Libadwaita / GTK 4 Widget */
+*,
+*:hover,
+*:active,
+*:focus,
+*:checked,
+*:selected,
+window,
+window.csd,
+dialog,
+window.dialog,
+alertdialog,
+headerbar,
+popover,
+popover.background,
+popover > contents,
+menu,
+tooltip,
+button,
+button.pill,
+button.flat,
+button.suggested-action,
+button.destructive-action,
+.linked > button,
+.linked > button:first-child,
+.linked > button:last-child,
+entry,
+dropdown,
+spinbutton,
+box,
+card,
+row,
+check,
+radio,
+switch,
+switch slider,
+progressbar,
+progressbar trough,
+progressbar progress,
+scale trough,
+scale slider,
+scrollbar,
+scrollbar trough,
+scrollbar slider {
+    border-radius: 0px !important;
+    outline-offset: 0px !important;
+}
+
+/* Windows, Sidebars & Views */
+window,
+.background,
+treeview.view,
+iconview,
+.view,
+textview text {
+    background-color: #0f0b0d !important;
+    color: #f2e6e9 !important;
+}
+
+.sidebar,
+placessidebar,
+navigation-view {
+    background-color: #160e12 !important;
+    color: #f2e6e9 !important;
+    border-right: 1px solid #2e161d !important;
+}
+
+/* Headerbars & Toolbars */
+headerbar,
+toolbar,
+menubar {
+    background-color: #1f1216 !important;
+    background-image: none !important;
+    color: #f2e6e9 !important;
+    border-bottom: 1px solid #2e161d !important;
+    box-shadow: none !important;
+}
+
+/* Dialog Windows & Action Buttons */
+window.dialog,
+alertdialog {
+    background-color: #0f0b0d !important;
+    color: #f2e6e9 !important;
+    border: 2px solid #ff3b5c !important;
+    box-shadow: none !important;
+}
+
+window.dialog button,
+alertdialog button {
+    background-color: #1f1216 !important;
+    background-image: none !important;
+    color: #f2e6e9 !important;
+    border: 1px solid #2e161d !important;
+    box-shadow: none !important;
+}
+
+window.dialog button:hover,
+alertdialog button:hover {
+    background-color: #2e161d !important;
+    border-color: #ff3b5c !important;
+    color: #ff3b5c !important;
+}
+
+window.dialog button.suggested-action,
+alertdialog button.suggested-action {
+    background-color: #ff3b5c !important;
+    border-color: #ff3b5c !important;
+    color: #0f0b0d !important;
+}
+
+window.dialog button.destructive-action,
+alertdialog button.destructive-action {
+    background-color: #dc143c !important;
+    border-color: #dc143c !important;
+    color: #f2e6e9 !important;
+}
+
+/* General Buttons & Inputs */
+button {
+    background-color: #1f1216 !important;
+    background-image: none !important;
+    color: #f2e6e9 !important;
+    border: 1px solid #2e161d !important;
+    box-shadow: none !important;
+}
+
+button:hover {
+    background-color: #2e161d !important;
+    border-color: #ff3b5c !important;
+}
+
+button:active,
+button:checked,
+button.suggested-action {
+    background-color: #ff3b5c !important;
+    color: #0f0b0d !important;
+    border-color: #ff3b5c !important;
+}
+
+entry {
+    background-color: #1f1216 !important;
+    color: #f2e6e9 !important;
+    border: 1px solid #2e161d !important;
+    box-shadow: none !important;
+    outline-color: #ff3b5c !important;
+}
+
+entry:focus {
+    border-color: #ff3b5c !important;
+}
+
+/* Selections & Checkboxes */
+*:selected,
+selection,
+row:selected {
+    background-color: #2e161d !important;
+    color: #ff3b5c !important;
+}
+
+check:checked,
+radio:checked {
+    background-color: #ff3b5c !important;
+    border-color: #ff3b5c !important;
+    color: #0f0b0d !important;
+}
+
+/* Menus & Popovers */
+popover,
+popover.background,
+popover > contents {
+    background-color: #1f1216 !important;
+    color: #f2e6e9 !important;
+    border: 1px solid #ff3b5c !important;
+    box-shadow: none !important;
+}
+
+/* Thin Crimson Scrollbars */
+scrollbar slider {
+    background-color: #2e161d !important;
+    min-width: 6px;
+    min-height: 6px;
+}
+
+scrollbar slider:hover {
+    background-color: #ff3b5c !important;
+}
+
