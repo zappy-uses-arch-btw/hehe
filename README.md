@@ -2,6 +2,7 @@ This are my dotfiles! for my setup \
 not in any ones liking so go back if you came finding some good looking ones
 
 Deps=> ``` All folders contains README.md with dependencies in it check them :) ```
+
 Fonts=> \
 ```text
 Sway     : Terminus,JetBrains Mono,Font Awesome 7 
